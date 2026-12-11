@@ -3,11 +3,6 @@
 	url = https://github.com/Yundera/settings-center-app
 	branch = main
 
-[submodule "packages/proxmox-middleware"]
-	path = packages/proxmox-middleware
-	url = https://github.com/Yundera/yundera-proxmox-middleware.git
-	branch = main
-
 [submodule "packages/pcs-orchestrator"]
 	path = packages/pcs-orchestrator
 	url = https://github.com/Yundera/pcs-orchestrator.git

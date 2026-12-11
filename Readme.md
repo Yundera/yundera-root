@@ -147,8 +147,7 @@ Yundera is split into two tiers: shared Yundera infrastructure, and the Personal
 |---|---|---|
 | **NSL.SH backend** | [`packages/nsl.sh`](./packages/nsl.sh) | Domain management API, Firebase auth, libp2p signature verification |
 | **NSL.SH gateway** | [`packages/nsl.sh`](./packages/nsl.sh) | SSL termination and dynamic domain resolution (OpenResty + Lua) |
-| **pcs-orchestrator** | [`packages/pcs-orchestrator`](./packages/pcs-orchestrator) | PCS VM lifecycle (create / reboot / delete) over SSH + Proxmox |
-| **proxmox-middleware** | [`packages/proxmox-middleware`](./packages/proxmox-middleware) | FastAPI abstraction over the Proxmox cluster API |
+| **pcs-orchestrator** | [`packages/pcs-orchestrator`](./packages/pcs-orchestrator) | PCS VM lifecycle (create / reboot / delete) over SSH + host-provider middlewares |
 | **demo** | [`packages/demo`](./packages/demo) | Scheduled cleanup and re-provisioning of demo PCS instances |
 | **yundera-smtp-handler** | [`packages/yundera-smtp-handler`](./packages/yundera-smtp-handler) | Container that handles outbound SMTP for Yundera services |
 | **web3/soroban** | [`packages/web3/soroban`](./packages/web3/soroban) | Stellar/Soroban smart contracts + Astro frontend for on-chain payments |
@@ -192,7 +191,6 @@ Each package is a separate repository with its own license:
 | [template-root](https://github.com/Yundera/template-root) | PCS | MIT |
 | [settings-center-app](https://github.com/Yundera/settings-center-app) | PCS | MIT |
 | pcs-orchestrator | Server | Proprietary |
-| proxmox-middleware | Server | Proprietary |
 | demo, yundera-smtp-handler, web3/soroban | Server | Proprietary |
 
 **In short:** open-source server, paid managed hosting. Everything that runs on your Personal Cloud Server is open source. The platform that provisions and operates servers for Yundera customers is proprietary; that is what the subscription pays for.
