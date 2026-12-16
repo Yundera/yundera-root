@@ -13,3 +13,4 @@ packages/mesh-router-backend/.pnpm-store/*
 packages/.claude/settings.local.json
 .claude/scheduled_tasks.lock
 /packages/pcs-dashboard/.pnpm-store/
+.claude/
